@@ -4,7 +4,7 @@ title: Intelligent Ultrasound Digital Twin
 description: A provenance-aware biomedical-engineering research framework for quantitative ultrasound image analysis and reproducible digital experiments.
 ---
 
-# Intelligent Ultrasound Digital Twin
+## Research portfolio
 
 **A provenance-aware biomedical-engineering research framework for quantitative ultrasound image analysis, uncertainty-aware monitoring, controlled digital experiments, and reproducible evidence.**
 
