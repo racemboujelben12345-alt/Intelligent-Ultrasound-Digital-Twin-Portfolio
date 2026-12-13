@@ -2,7 +2,7 @@
 
 ## Project title
 
-**Intelligent Ultrasound Digital Twin**
+Intelligent Ultrasound Digital Twin
 
 ## Motivation
 
