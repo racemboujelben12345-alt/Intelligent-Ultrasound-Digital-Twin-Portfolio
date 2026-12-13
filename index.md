@@ -51,4 +51,3 @@ This is a documentation-only portfolio edition. It does not publish the private 
 **Academic context:** INTEK — Université de Jendouba
 
 [GitHub repository](https://github.com/racemboujelben12345-alt/Intelligent-Ultrasound-Digital-Twin-Portfolio)
-
